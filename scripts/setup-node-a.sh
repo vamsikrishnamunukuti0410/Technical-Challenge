@@ -24,7 +24,7 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.
 apt-get update -y
 apt-get install -y docker-ce docker-ce-cli containerd.io
 usermod -aG docker ubuntu
-newgrp docker  
+
 
 echo "=== Generating TLS Certificates ==="
 mkdir -p $CERTS_DIR
